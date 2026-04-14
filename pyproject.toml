@@ -1,0 +1,10 @@
+[project]
+name = "tombury-heal"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dash>=4.1.0",
+    "mne>=1.12.0",
+]
